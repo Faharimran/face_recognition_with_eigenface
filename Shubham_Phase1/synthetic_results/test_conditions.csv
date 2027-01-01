@@ -1,0 +1,23 @@
+condition,method,correct,total,accuracy,drop_pp
+Clean,Pixels,50,64,0.78125,0.0
+Clean,PCA,52,64,0.8125,0.0
+Light x0.50,Pixels,9,64,0.140625,64.0625
+Light x0.50,PCA,9,64,0.140625,67.1875
+Light x0.75,Pixels,17,64,0.265625,51.5625
+Light x0.75,PCA,17,64,0.265625,54.6875
+Light x1.25,Pixels,37,64,0.578125,20.3125
+Light x1.25,PCA,35,64,0.546875,26.5625
+Light x1.50,Pixels,20,64,0.3125,46.875
+Light x1.50,PCA,18,64,0.28125,53.125
+Top 25%,Pixels,32,64,0.5,28.125
+Top 25%,PCA,30,64,0.46875,34.375
+Top 50%,Pixels,4,64,0.0625,71.875
+Top 50%,PCA,4,64,0.0625,75.0
+Middle 25%,Pixels,6,64,0.09375,68.75
+Middle 25%,PCA,7,64,0.109375,70.3125
+Middle 50%,Pixels,7,64,0.109375,67.1875
+Middle 50%,PCA,6,64,0.09375,71.875
+Bottom 25%,Pixels,36,64,0.5625,21.875
+Bottom 25%,PCA,36,64,0.5625,25.0
+Bottom 50%,Pixels,6,64,0.09375,68.75
+Bottom 50%,PCA,6,64,0.09375,71.875

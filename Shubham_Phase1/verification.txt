@@ -1,0 +1,79 @@
+PHASE 1  |  SYNTHETIC DATA ONLY
+
+Unit tests with scikit-learn 1.8.0 and saved-results audit
+test_all_correct (test_evaluation.TestAccuracy.test_all_correct) ... ok
+test_all_wrong (test_evaluation.TestAccuracy.test_all_wrong) ... ok
+test_column_instead_of_vector (test_evaluation.TestAccuracy.test_column_instead_of_vector) ... ok
+test_empty_inputs (test_evaluation.TestAccuracy.test_empty_inputs) ... ok
+test_missing_prediction (test_evaluation.TestAccuracy.test_missing_prediction) ... ok
+test_three_out_of_four (test_evaluation.TestAccuracy.test_three_out_of_four) ... ok
+test_all_correct_returns_empty_integer_vector (test_evaluation.TestErrors.test_all_correct_returns_empty_integer_vector) ... ok
+test_all_wrong (test_evaluation.TestErrors.test_all_wrong) ... ok
+test_error_rate_complements_accuracy (test_evaluation.TestErrors.test_error_rate_complements_accuracy) ... ok
+test_invalid_inputs (test_evaluation.TestErrors.test_invalid_inputs) ... ok
+test_one_error_in_four (test_evaluation.TestErrors.test_one_error_in_four) ... ok
+test_positions_with_repeated_string_ids (test_evaluation.TestErrors.test_positions_with_repeated_string_ids) ... ok
+test_brightness_clipping (test_phase1.TestChanges.test_brightness_clipping) ... ok
+test_extreme_masks_and_invalid_inputs (test_phase1.TestChanges.test_extreme_masks_and_invalid_inputs) ... ok
+test_mask_positions (test_phase1.TestChanges.test_mask_positions) ... ok
+test_variants_keep_rows_in_order (test_phase1.TestChanges.test_variants_keep_rows_in_order) ... ok
+test_nearest_coordinates_and_tie (test_phase1.TestDemoModels.test_nearest_coordinates_and_tie) ... ok
+test_one_varying_pixel (test_phase1.TestDemoModels.test_one_varying_pixel) ... ok
+test_projection_uses_training_mean (test_phase1.TestDemoModels.test_projection_uses_training_mean) ... ok
+test_reject_excess_rank (test_phase1.TestDemoModels.test_reject_excess_rank) ... ok
+test_chart_plots_measured_means (test_phase1.TestExperimentLogic.test_chart_plots_measured_means) ... ok
+test_clean_predictions_without_labels (test_phase1.TestExperimentLogic.test_clean_predictions_without_labels) ... ok
+test_full_run_is_independent_of_test_labels (test_phase1.TestExperimentLogic.test_full_run_is_independent_of_test_labels) ... ok
+test_percentage_point_drop (test_phase1.TestExperimentLogic.test_percentage_point_drop) ... ok
+test_summary_sample_sd (test_phase1.TestExperimentLogic.test_summary_sample_sd) ... ok
+test_validation_on_two_separated_groups (test_phase1.TestExperimentLogic.test_validation_on_two_separated_groups) ... ok
+test_bad_candidates_or_scores (test_phase1.TestLabelsAndSplits.test_bad_candidates_or_scores) ... ok
+test_balanced_disjoint_split (test_phase1.TestLabelsAndSplits.test_balanced_disjoint_split) ... ok
+test_confusion_rows_are_actual_ids (test_phase1.TestLabelsAndSplits.test_confusion_rows_are_actual_ids) ... ok
+test_invalid_split (test_phase1.TestLabelsAndSplits.test_invalid_split) ... ok
+test_select_known_best (test_phase1.TestLabelsAndSplits.test_select_known_best) ... ok
+test_synthetic_counts_and_repeatability (test_phase1.TestLabelsAndSplits.test_synthetic_counts_and_repeatability) ... ok
+test_tie_chooses_smaller_k_even_if_unsorted (test_phase1.TestLabelsAndSplits.test_tie_chooses_smaller_k_even_if_unsorted) ... ok
+test_known_labels (test_sklearn.TestSklearnAgreement.test_known_labels) ... ok
+test_saved_synthetic_predictions (test_sklearn.TestSklearnAgreement.test_saved_synthetic_predictions) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 1.366s
+
+OK
+Passed | 256 unique images and five balanced, disjoint train/validation splits
+Passed | All 95 validation settings across splits and the validation-only choice
+Passed | 1,408 predictions, accuracy, error rates, mistake positions and drops
+Passed | All 256 matrix cells agree with the 64 clean PCA predictions
+
+Separate environment with only the required packages
+Ran 35 tests in 1.351s
+
+OK (skipped=2)
+Passed | 256 unique images and five balanced, disjoint train/validation splits
+Passed | All 95 validation settings across splits and the validation-only choice
+Passed | 1,408 predictions, accuracy, error rates, mistake positions and drops
+Passed | All 256 matrix cells agree with the 64 clean PCA predictions
+
+Reproducibility check against the original Student3_Phase1.zip
+Original archive SHA-256  e8a9c1e589e2288f8a00203ae2400b859bc11f00a8f1606bbd4bb2dfe09a6752
+Reran the original settings in an empty output folder. All 14 files matched byte for byte.
+Validation selected k = 80. Clean PCA had 52/64 correct and 12/64 wrong (18.75% error).
+Raw pixels had 50/64 correct. All data are synthetic.
+
+Identical  accuracy_by_k.png
+Identical  accuracy_by_size.png
+Identical  clean_pca_confusion.csv
+Identical  confusion_matrix.png
+Identical  query_examples.png
+Identical  robustness.png
+Identical  split_membership.csv
+Identical  synthetic_images.npz
+Identical  test_conditions.csv
+Identical  test_predictions.csv
+Identical  training_size.csv
+Identical  training_size_runs.csv
+Identical  validation_k.csv
+Identical  validation_k_runs.csv
+
+Worked examples passed in README.md and TEAM_HANDOFF.md.
